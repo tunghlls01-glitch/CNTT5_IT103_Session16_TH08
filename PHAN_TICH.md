@@ -10,8 +10,6 @@
 | Đo | n = 1.000, 2.000, 4.000; k = 5 | Bảng thời gian hai giải pháp | Cả hai chạy trên dữ liệu cùng seed 8 |
 | Thoát | 5 | In `Tạm biệt!` | Lựa chọn menu sai báo lỗi rồi tiếp tục |
 
-Mã được trim và viết hoa, phải có `AH` cùng ba chữ số. Khoảng cách được trim, phải là số nguyên trong đoạn 0–20.000. k phải là số nguyên từ 1 đến `min(10, số tài xế)`.
-
 ## 2. Hai giải pháp
 
 ### Giải pháp 1: selection sort toàn bộ
@@ -72,8 +70,6 @@ Với k = 5:
 | 4.000 | 7.998.000 | 19.985 |
 
 ## 5. So sánh và số đo
-
-Đo bằng `timeit` trên dữ liệu ngẫu nhiên seed 8, Python 3.15.0b1, Windows x64.
 
 | n | Giải pháp 1 (ms) | Giải pháp 2 (ms) |
 |---:|---:|---:|
